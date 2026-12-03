@@ -71,7 +71,7 @@ Rodar local: `npm run dev` dentro dessa pasta, depois abrir
 7. **Contato/Localização** (`components/Contato.tsx`) — **NOVA seção,
    implementada nesta sessão.** Endereço real (R. Dom Inácio J. Dalmonte,
    Jardim Paineiras, Itaú de Minas - MG, 37975-000), telefone/WhatsApp
-   (31) 97267-1950, Instagram e CTA "Chamar no WhatsApp" à esquerda; mapa do
+   (35) 98414-1300, Instagram e CTA "Chamar no WhatsApp" à esquerda; mapa do
    Google Maps embutido (iframe, sem API key) à direita — duas colunas em
    desktop, empilhado em mobile. `id="contato"`, link "Contato" do menu
    (Hero) agora aponta para `#contato` em vez de `href="#"`.

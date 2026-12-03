@@ -44,14 +44,14 @@ export function Contato() {
               </span>
             </div>
             <a
-              href="tel:+5531972671950"
+              href="tel:+5535984141300"
               className="flex items-center gap-3 text-sm text-navy-900 hover:text-blue-600 md:text-base"
             >
               <Phone size={20} className="shrink-0 text-blue-600" />
-              (31) 97267-1950
+              (35) 98414-1300
             </a>
             <a
-              href="https://wa.me/5531972671950"
+              href="https://wa.me/5535984141300"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-3 text-sm text-navy-900 hover:text-blue-600 md:text-base"
@@ -71,7 +71,7 @@ export function Contato() {
           </div>
 
           <a
-            href="https://wa.me/5531972671950"
+            href="https://wa.me/5535984141300"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-8 inline-flex items-center rounded-full bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-navy-900"

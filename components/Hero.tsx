@@ -58,11 +58,11 @@ export function Hero() {
 
         <div className="flex items-center gap-4">
           <a
-            href="tel:+553584141300"
+            href="tel:+5535984141300"
             className="hidden lg:flex items-center gap-2 text-sm font-medium text-navy-900"
           >
             <Phone size={16} />
-            (35) 8414-1300
+            (35) 98414-1300
           </a>
           <a
             href="https://instagram.com/novaeratintas"
@@ -72,7 +72,7 @@ export function Hero() {
             <InstagramIcon size={16} />
           </a>
           <a
-            href="https://wa.me/553584141300"
+            href="https://wa.me/5535984141300"
             aria-label="WhatsApp"
             className="hidden lg:flex h-9 w-9 items-center justify-center rounded-full bg-navy-900 text-white"
           >
@@ -125,7 +125,7 @@ export function Hero() {
             ))}
             <div className="mt-2 flex items-center gap-3 border-t border-offwhite px-3 pt-3">
               <a
-                href="tel:+553584141300"
+                href="tel:+5535984141300"
                 aria-label="Telefone"
                 className="flex h-9 w-9 items-center justify-center rounded-full bg-navy-900 text-white"
               >
@@ -139,7 +139,7 @@ export function Hero() {
                 <InstagramIcon size={16} />
               </a>
               <a
-                href="https://wa.me/553584141300"
+                href="https://wa.me/5535984141300"
                 aria-label="WhatsApp"
                 className="flex h-9 w-9 items-center justify-center rounded-full bg-navy-900 text-white"
               >
