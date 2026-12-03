@@ -43,9 +43,10 @@ export function Hero() {
       />
 
       <div className="absolute inset-x-0 top-0 flex items-center justify-between px-6 py-6 md:px-12">
-        <span className="rounded-full bg-navy-900 px-5 py-2 text-sm font-semibold text-white">
-          Início
-        </span>
+        <StoreCta
+          label="Loja"
+          className="rounded-full bg-navy-900 px-5 py-2 text-sm font-semibold text-white"
+        />
 
         <nav className="hidden lg:absolute lg:left-1/2 lg:flex lg:-translate-x-1/2 items-center gap-8 text-sm font-medium text-navy-900">
           {NAV_ITEMS.map(({ label, href }) => (

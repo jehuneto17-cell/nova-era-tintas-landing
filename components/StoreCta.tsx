@@ -4,11 +4,13 @@ type StoreCtaProps = {
   className?: string;
   /** Quando true, não renderiza o texto "Ver produtos" — usado sobre um botão já desenhado numa imagem. */
   visuallyHidden?: boolean;
+  /** Texto do link (padrão "Ver produtos"). */
+  label?: string;
   "aria-label"?: string;
 };
 
-export function StoreCta({ className, visuallyHidden, "aria-label": ariaLabel }: StoreCtaProps) {
-  const label = visuallyHidden ? null : "Ver produtos";
+export function StoreCta({ className, visuallyHidden, label: texto = "Ver produtos", "aria-label": ariaLabel }: StoreCtaProps) {
+  const label = visuallyHidden ? null : texto;
 
   return (
     <>

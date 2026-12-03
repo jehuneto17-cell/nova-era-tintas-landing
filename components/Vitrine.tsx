@@ -28,9 +28,8 @@ export function Vitrine() {
 
         <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {CATEGORIAS.map(({ nome, imagem, w, h }, i) => (
-            <motion.a
+            <motion.div
               key={nome}
-              href="#"
               initial={reduceMotion ? undefined : { opacity: 0, y: 12 }}
               whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
@@ -50,7 +49,8 @@ export function Vitrine() {
               <span className="absolute bottom-5 left-6 text-lg font-bold text-white">
                 {nome}
               </span>
-            </motion.a>
+              <StoreCta visuallyHidden aria-label={nome} className="absolute inset-0" />
+            </motion.div>
           ))}
         </div>
 
